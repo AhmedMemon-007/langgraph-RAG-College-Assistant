@@ -7,7 +7,8 @@ It also includes an optional **LLM-as-a-judge** check (faithfulness check). A se
 ![How the College Assistant works](architecture.png)
 
 ---
-
+URL= https://rag-college-assistant-ahmed007.streamlit.app/
+---
 ## Features
 
 - **Question routing:** an LLM classifies each question as `academic`, `fee` or `general`.
