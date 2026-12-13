@@ -99,7 +99,7 @@ pip install -r requirements.txt
 
 Create a file named `.env` in the project folder:
 ```
-HUGGINGFACEHUB_API_TOKEN=your_hugging_face_token_here
+HF_TOKEN=your_hugging_face_token_here
 ```
 You can create a token at <https://huggingface.co/settings/tokens>. The `.env` file is in `.gitignore`, so it will not be uploaded.
 
